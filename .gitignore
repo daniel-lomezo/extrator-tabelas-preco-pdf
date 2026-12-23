@@ -1,0 +1,10 @@
+.env
+.venv/
+dados/case.db
+__pycache__/
+*.pyc
+.pytest_cache/
+saida/
+
+# notas pessoais de planejamento (fora do repositório público)
+PLANO.md
